@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+checkpoints/*.pth
+data/raw/
+outputs/*.png
+outputs/*.jpg
